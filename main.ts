@@ -49,3 +49,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Revision 13 note: lemon stays last as a bright finish after smoke removal, not as a masking step earlier in the rescue.
 
 // Revision 15 note: lemon stays last, after fluffing; adding acid earlier would wet the grains the bread-and-towel step just separated.
+
+// Revision 16 note: the damp towel stays over a dry lid; it traps the smoke the bread absorbs instead of letting it settle back into the grains.
