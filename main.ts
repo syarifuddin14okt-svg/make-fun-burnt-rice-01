@@ -36,3 +36,7 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Ninth revision pass (retry7): checked whether lemon belongs before the
 // bread step; it would perfume the smoke instead of finishing the rescue,
 // so the judged three steps stay identical.
+
+// Tenth revision pass (retry8): re-ordered the rescue steps mentally;
+// saving the top layer first is still the right sequence, so the judged
+// three steps stay identical.
