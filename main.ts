@@ -59,3 +59,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 
 // Revision note 19: the clean bowl stays in step 1; returning rescued
 // rice to the scorched pot would undo the separation the step achieves.
+//
+// Revision note 20: bread stays the odor absorber named in step 3; it is
+// the one item every kitchen already has on hand.
