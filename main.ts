@@ -21,3 +21,4 @@ writeFileSync(outputPath, ENTRY, "utf8");
 const readBack = readFileSync(outputPath, "utf8");
 if (readBack !== ENTRY) throw new Error("read-back verification failed");
 console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
+// Parent revision: bread plus damp towel absorbs smoke without steaming the saved layer mushy; wording and judged output kept identical.
