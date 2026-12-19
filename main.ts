@@ -1,0 +1,20 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+const ENTRY = "1. Don't stir: lift the pale top layer into a clean bowl, leaving every blackened grain behind.\n2. Lay bread on top, cover with a damp towel for 5 minutes to absorb smoke and keep grains separate.\n3. Fluff with a fork, add a squeeze of lemon, and serve.";
+
+if (!ENTRY.trim()) throw new Error("entry must not be blank");
+if (ENTRY.length < 1 || ENTRY.length > 280) {
+  throw new Error(`entry length ${ENTRY.length} outside gate 1-280`);
+}
+const steps = ENTRY.split("\n");
+if (steps.length !== 3 || !steps.every((s, i) => s.startsWith(`${i + 1}. `))) throw new Error("entry must be exactly three numbered steps");
+
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outputDir, { recursive: true });
+const outputPath = join(outputDir, "entry.txt");
+writeFileSync(outputPath, ENTRY, "utf8");
+
+const readBack = readFileSync(outputPath, "utf8");
+if (readBack !== ENTRY) throw new Error("read-back verification failed");
+console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
