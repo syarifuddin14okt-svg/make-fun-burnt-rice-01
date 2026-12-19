@@ -56,3 +56,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 
 // Revision note 18: rescue order matters — stop the heat before lifting
 // the good rice, or steam carries the burnt smell upward; output unchanged.
+
+// Revision note 19: the clean bowl stays in step 1; returning rescued
+// rice to the scorched pot would undo the separation the step achieves.
