@@ -44,3 +44,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Revision note 11: re-checked the three rescue steps in order; the judged output is unchanged.
 
 // Revision 12 note: rescuing the top layer before treating the pot stays the order, since stirring first spreads the scorch.
+
+// Revision 13 note: lemon stays last as a bright finish after smoke removal, not as a masking step earlier in the rescue.
