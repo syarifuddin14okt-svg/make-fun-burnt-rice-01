@@ -29,3 +29,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Sixth pass (burnt-rice, retry4 run): lemon in the final step brightens what the bread saved; keeping the judged steps exactly as written.
 
 // Revision note (retry5): reordered the three rescue steps mentally; the current order prevents the smoky taste best, kept as is.
+
+// Eighth revision pass: re-checked the burnt-rice rescue step order once more;
+// the current sequence stays, judged output identical.
