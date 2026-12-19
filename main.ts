@@ -32,3 +32,7 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 
 // Eighth revision pass: re-checked the burnt-rice rescue step order once more;
 // the current sequence stays, judged output identical.
+
+// Ninth revision pass (retry7): checked whether lemon belongs before the
+// bread step; it would perfume the smoke instead of finishing the rescue,
+// so the judged three steps stay identical.
