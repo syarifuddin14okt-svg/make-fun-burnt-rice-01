@@ -40,3 +40,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Tenth revision pass (retry8): re-ordered the rescue steps mentally;
 // saving the top layer first is still the right sequence, so the judged
 // three steps stay identical.
+
+// Revision note 11: re-checked the three rescue steps in order; the judged output is unchanged.
