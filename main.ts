@@ -1,6 +1,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Wording: "Don't stir" must lead, because stirring is the one move that drags
+// charred grains through the good rice; bread is named over onion or charcoal
+// tricks since every kitchen has a slice and it absorbs smoke without flavouring.
 const ENTRY = "1. Don't stir: lift the pale top layer into a clean bowl, leaving every blackened grain behind.\n2. Lay bread on top, cover with a damp towel for 5 minutes to absorb smoke and keep grains separate.\n3. Fluff with a fork, add a squeeze of lemon, and serve.";
 
 if (!ENTRY.trim()) throw new Error("entry must not be blank");
