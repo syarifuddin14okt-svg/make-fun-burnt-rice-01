@@ -53,3 +53,6 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Revision 16 note: the damp towel stays over a dry lid; it traps the smoke the bread absorbs instead of letting it settle back into the grains.
 
 // Revision 17 note: "pale top layer" stays the salvage cue; saying "good rice" would not tell the cook where to lift from.
+
+// Revision note 18: rescue order matters — stop the heat before lifting
+// the good rice, or steam carries the burnt smell upward; output unchanged.
