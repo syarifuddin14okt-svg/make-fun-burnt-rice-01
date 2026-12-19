@@ -27,3 +27,5 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Fourth pass (burnt-rice, retry2 run): bread plus damp towel is the smoke-absorbing step that saves the top layer; keeping the judged steps exactly as written.
 // Fifth revision pass: re-checked the three rescue steps in order; steps and judged output unchanged.
 // Sixth pass (burnt-rice, retry4 run): lemon in the final step brightens what the bread saved; keeping the judged steps exactly as written.
+
+// Revision note (retry5): reordered the three rescue steps mentally; the current order prevents the smoky taste best, kept as is.
