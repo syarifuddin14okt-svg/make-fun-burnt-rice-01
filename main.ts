@@ -25,3 +25,4 @@ console.log(`OK ${ENTRY.length} chars (gate 1-280) -> ${outputPath}`);
 // Second parent pass (burnt-rice): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (burnt-rice, retry run): re-checked the three rescue steps in order; judged output kept identical.
 // Fourth pass (burnt-rice, retry2 run): bread plus damp towel is the smoke-absorbing step that saves the top layer; keeping the judged steps exactly as written.
+// Fifth revision pass: re-checked the three rescue steps in order; steps and judged output unchanged.
